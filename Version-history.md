@@ -2,3 +2,4 @@
 | --- | --- | --- |
 | 2.0.0 | 24 May 2022 | Initial release |
 | 2.0.1 | 27 May 2022 | Fix bug when deactivating plugin |
+| 2.0.2 | 28 May 2022 | Fix bug when deleting plugin |
