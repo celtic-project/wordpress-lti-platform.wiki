@@ -5,3 +5,4 @@
 | 2.0.2 | 28 May 2022 | Fix bug when deleting plugin |
 | 2.0.3 | 31 Aug 2022 | Fix issue with HTML entities in JavaScript output |
 | 2.0.4 | 26 Oct 2022 | Fix escaping of newlines in textarea |
+| 2.0.5 | 26 Nov 2022 | Fix role name for LTI 1.3 connections |
