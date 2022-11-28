@@ -6,3 +6,4 @@
 | 2.0.3 | 31 Aug 2022 | Fix issue with HTML entities in JavaScript output |
 | 2.0.4 | 26 Oct 2022 | Fix escaping of newlines in textarea |
 | 2.0.5 | 26 Nov 2022 | Fix role name for LTI 1.3 connections |
+| 2.0.6 | 28 Nov 2022 | Send context-level roles for non-LTI 1.3 messages |
