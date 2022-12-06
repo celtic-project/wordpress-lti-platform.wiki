@@ -14,7 +14,7 @@ This plugin is available from the WordPress plugin repository and so can be inst
 1. Enter `LTI Platform` as the *Keyword*.
 1. Click on the `Install Now` button for the *LTI Platform* plugin.
 
-Repeat the above steps to install the *ceLTIc LTI Library* plugin and activate it once installed.
+Repeat the above steps to install the *ceLTIc LTI Library* plugin (version 4.10.0, or later) and activate it once installed.
 
 ### Using Composer
 
@@ -37,6 +37,11 @@ Alternatively the source files and dependencies can be added manually by extract
 ![Plugins page in the Admin Dashboard](images/plugins.png)
 
 Once enabled, the plugin a new menu option named *LTI Tools* will appear in the *Settings* menu of a site's admin dashboard.  A menu option named *Network LTI Tools* will also be added to the *Settings* menu of the network admin dashboard when using a multisite instance of WordPress.
+
+## Updating the plugin
+
+* When updating to version 2.1.0 check that version 4.10.0 (or later) of the *ceLTIc LTI Library* (plugin or source files) is also installed.
+* Version 2.1.0 introduces a setting for role mappings - review each tool which has been configure to ensure that the default role mappings are appropriate.
 
 ## Removing the plugin
 

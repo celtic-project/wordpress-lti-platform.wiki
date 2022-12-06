@@ -1,1 +1,1 @@
-The LTI Platform plugin for WordPress is written in PHP for use with WordPress 5.0 (or later). It uses the open source [PHP LTI class library](https://github.com/celtic-project/LTI-PHP) for handling the LTI-related communications.
+The LTI Platform plugin for WordPress is written in PHP for use with WordPress 5.0 (or later). It uses the open source [PHP LTI class library](https://github.com/celtic-project/LTI-PHP) (version 4.10.0, or later) for handling the LTI-related communications.

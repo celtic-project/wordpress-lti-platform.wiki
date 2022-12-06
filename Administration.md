@@ -19,22 +19,31 @@ A tool which has been moved to the bin can be permanently deleted by clicking on
 ![Default settings page in the Admin Dashboard](images/defaultsettings.png)
 
 1. General Settings
-  * *Debug mode* - check this box to use debug-level logging for connections to this tool.
-  * *Delete data on uninstall?* - check this box to have all tools and settings deleted when the plugin is uninstalled.
-  * *PLatform GUID* - an optional string which will be sent as the *tool_consumer_instance_guid* parameter (or equivalent claim) in messages.
+* *Debug mode* - check this box to use debug-level logging for connections to this tool.
+* *Delete data on uninstall?* - check this box to have all tools and settings deleted when the plugin is uninstalled.
+* *Platform GUID* - an optional string which will be sent as the *tool_consumer_instance_guid* parameter (or equivalent claim) in messages.
 2. Privacy Settings
   * *Send user's name?* - check this box to include the user's name in LTI launch messages
   * *Send user's ID?* - check this box to include the user's ID in LTI launch messages
   * *Send user's email?* - check this box to include the user's email address in LTI launch messages
   * *Send user's role?* - check this box to include the user's role in LTI launch messages
   * *Send user's username?* - check this box to include the user's username (login ID) in LTI launch messages
-3. Presentation Settings
+3. Role Mappings
+    This section allows the default role mapping for a tool to be specified.  Each WordPress role may be associated with zero, one or more LTI roles.  The selection here represents the default mappings used when adding a new tool (see below).  The following LTI roles are supported:
+    * Administrator
+    * Content developer
+    * Instructor
+    * Learner
+    * Mentor
+    * Teaching assistant
+4. Presentation Settings
   * *Presentation target* - select where the LTI tool should be opened (new window, popup, iframe, or embed)
   * *Width of popup window* - the width to use when opening an LTI tool in a popup window or iframe, including when embedded (optional)
   * *Height of popup window* - the height to use when opening an LTI tool in a popup window or iframe, including when embedded (optional)
-4. Security settings
+5. Security settings
   * *Key ID* - value to use for the *kid* header in a JWT (required for LTI 1.3 connections only).
   * *Private key* - the private key in PEM format used to sign messages being sent to tools (required for LTI 1.3 connections only).  The same private key is used for all tools.
+  * *Offer platform storage to tools?* - check this box to implement a browser-based storage facility for use by LTI tools.
 
 ## Add/edit LTI tool page
 
@@ -55,16 +64,18 @@ An LTI tool has the following configuration settings.  When adding a new tool, s
   * *Presentation target* - select where the LTI tool should be opened (new window, popup, iframe, or embed).
   * *Width of popup window* - the width to use when opening an LTI tool in a popup window or iframe, including when embedded (optional).
   * *Height of popup window* - the height to use when opening an LTI tool in a popup window or iframe, including when embedded (optional).
-3. Privacy Settings
+3. Role mappings
+    Use this section to select the LTI role(s), if any, which should be passed to the tool for each user based on their WordPress role.  The initial selection for a tool will be that specified on the default settings page (see above).
+4. Privacy Settings
   * *Send user's name?* - check this box to include the user's name in LTI messages.
   * *Send user's ID?* - check this box to include the user's ID in LTI messages.
   * *Send user's email?* - check this box to include the user's email address in LTI messages.
   * *Send user's role?* - check this box to include the user's role in LTI messages.
   * *Send user's username?* - check this box to include the user's username (login ID) in LTI messages.
-4. LTI 1.0/1.1/1.2 Configuration
+5. LTI 1.0/1.1/1.2 Configuration
   * *Consumer Key* - as provided by the tool provider.
   * *Shared secret* - as provided by the tool provider.
-5. LTI 1.3 Configuration
+6. LTI 1.3 Configuration
   * *Login Initiation URL* - as provided by the tool provider.
   * *Redirection URI(s)* - as provided by the tool provider.
   * *Public Keyset URL* - as provided by the tool provider (or a public key).

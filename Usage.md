@@ -73,7 +73,7 @@ The message generated to connect to an LTI tool includes the following parameter
 * `oauth_signature_method` - the value `HMAC-SHA1`
 * `resource_link_id` - the value of the `id` attribute prefixed with the ID of the content page and a dash (for example, `183-iofkljfg`)
 * `resource_link_title` - the value of the `title` attribute, the text between the `shortcode` tags, or the `code` of the LTI tool
-* `roles` - either `urn:lti:instrole:ims/lis/Instructor` when the user has the capability to edit the content page, or `urn:lti:instrole:ims/lis/Learner`
+* `roles` - the role(s) configured for the tool based on the user's WordPress role (it is also possible for no roles to be passed)
 * `tool_consumer_info_product_family_code` - the value `WordPress`
 * `tool_consumer_info_version` - the WordPress version (for rxample, `5.6`)
 * `tool_consumer_instance_contact_email` - the site's administration email address
@@ -123,7 +123,7 @@ LTI 1.3 passes the same parameter values as LTI 1.0 but as claims in a JWT; for 
         "title": "..."
     },
     "https://purl.imsglobal.org/spec/lti/claim/roles": [
-        "urn:lti:instrole:ims/lis/..."
+        "http://purl.imsglobal.org/vocab/lis/v2/membership#..."
     ],
     "https://purl.imsglobal.org/spec/lti/claim/target_link_uri": "...",
     "https://purl.imsglobal.org/spec/lti/claim/tool_platform": {
