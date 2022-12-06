@@ -29,6 +29,7 @@ A tool which has been moved to the bin can be permanently deleted by clicking on
   * *Send user's role?* - check this box to include the user's role in LTI launch messages
   * *Send user's username?* - check this box to include the user's username (login ID) in LTI launch messages
 3. Role Mappings
+
     This section allows the default role mapping for a tool to be specified.  Each WordPress role may be associated with zero, one or more LTI roles.  The selection here represents the default mappings used when adding a new tool (see below).  The following LTI roles are supported:
     * Administrator
     * Content developer
