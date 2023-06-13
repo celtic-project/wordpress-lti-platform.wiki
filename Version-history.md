@@ -8,3 +8,4 @@
 | 2.0.5 | 26 Nov 2022 | Fix role name for LTI 1.3 connections |
 | 2.0.6 | 28 Nov 2022 | Send context-level roles for non-LTI 1.3 messages |
 | 2.1.0 |  6 Dec 2022 | Add role mappings option<br>Add support for platform storage<br>Remove lti_message_hint parameter |
+| 2.2.0 | 13 Jun 2023 | Add settings link to plugins page entry<br>Fix parsing of shortcode attributes containing entity codes<br>Send mixed case custom parameter names when using LTI 1.3<br>Check for input changes in textarea fields<br>Improve handling of option and role values<br>Ensure save message is displayed when using multisite<br>Add support for v5 of ceLTIc LTI library (forthcoming) |
