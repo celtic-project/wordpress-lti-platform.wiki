@@ -22,6 +22,7 @@ A tool which has been moved to the bin can be permanently deleted by clicking on
 * *Debug mode* - check this box to use debug-level logging for connections to this tool.
 * *Delete data on uninstall?* - check this box to have all tools and settings deleted when the plugin is uninstalled.
 * *Platform GUID* - an optional string which will be sent as the *tool_consumer_instance_guid* parameter (or equivalent claim) in messages.
+* *Check custom fields for shortcodes?* - check this box if you plan to insert a shortcode from a custom field of the page.
 2. Privacy Settings
   * *Send user's name?* - check this box to include the user's name in LTI launch messages
   * *Send user's ID?* - check this box to include the user's ID in LTI launch messages
@@ -41,6 +42,8 @@ A tool which has been moved to the bin can be permanently deleted by clicking on
   * *Presentation target* - select where the LTI tool should be opened (new window, popup, iframe, or embed)
   * *Width of popup window* - the width to use when opening an LTI tool in a popup window or iframe, including when embedded (optional)
   * *Height of popup window* - the height to use when opening an LTI tool in a popup window or iframe, including when embedded (optional)
+  * *Classes for launch link element* - space-separated list of class names (optional)
+  * *Styles for launch link element* - list of CSS styles (optional)
 5. Security settings
   * *Key ID* - value to use for the *kid* header in a JWT (required for LTI 1.3 connections only).
   * *Private key* - the private key in PEM format used to sign messages being sent to tools (required for LTI 1.3 connections only).  The same private key is used for all tools.
@@ -65,6 +68,8 @@ An LTI tool has the following configuration settings.  When adding a new tool, s
   * *Presentation target* - select where the LTI tool should be opened (new window, popup, iframe, or embed).
   * *Width of popup window* - the width to use when opening an LTI tool in a popup window or iframe, including when embedded (optional).
   * *Height of popup window* - the height to use when opening an LTI tool in a popup window or iframe, including when embedded (optional).
+  * *Classes for launch link element* - space-separated list of class names (optional)
+  * *Styles for launch link element* - list of CSS styles (optional)
 3. Role mappings
     Use this section to select the LTI role(s), if any, which should be passed to the tool for each user based on their WordPress role.  The initial selection for a tool will be that specified on the default settings page (see above).
 4. Privacy Settings
