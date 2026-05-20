@@ -11,3 +11,4 @@
 | 2.2.0 | 13 Jun 2023 | Add settings link to plugins page entry<br>Fix parsing of shortcode attributes containing entity codes<br>Send mixed case custom parameter names when using LTI 1.3<br>Check for input changes in textarea fields<br>Improve handling of option and role values<br>Ensure save message is displayed when using multisite<br>Add support for v5 of ceLTIc LTI library (forthcoming) |
 | 2.2.1 | 23 Jun 2024 | Fix bug with target_link_uri in launch message |
 | 2.3.0 | 16 Nov 2024 | Handling of attribute values containing quotes and semicolons improved<br>Added optional `class` and `style` attributes to shortcode to alter default CSS presentation<br>Added optional `output` attribute to shortcode to support bespoke HTML |
+| 2.3.1 | 20 May 2026 | Improved descriptive text on input pages<br>Ensure debug logging level is set<br>Add support for encrypting shared secret values
