@@ -83,6 +83,7 @@ An LTI tool has the following configuration settings.  When adding a new tool, s
   * *Shared secret* - as provided by the tool provider.
 6. LTI 1.3 Configuration
   * *Login Initiation URL* - as provided by the tool provider.
+  * *Initiate login using GET?* - Check this box to send *Initiate Login* requests to this tool using GET (rather than POST).
   * *Redirection URI(s)* - as provided by the tool provider.
   * *Public Keyset URL* - as provided by the tool provider (or a public key).
   * *Public key (PEM format)* - as provided by the tool provider (or a public keyset URL).

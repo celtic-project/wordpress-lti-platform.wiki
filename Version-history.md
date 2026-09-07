@@ -12,3 +12,4 @@
 | 2.2.1 | 23 Jun 2024 | Fix bug with target_link_uri in launch message |
 | 2.3.0 | 16 Nov 2024 | Handling of attribute values containing quotes and semicolons improved<br>Added optional `class` and `style` attributes to shortcode to alter default CSS presentation<br>Added optional `output` attribute to shortcode to support bespoke HTML |
 | 2.3.1 | 20 May 2026 | Improved descriptive text on input pages<br>Ensure debug logging level is set<br>Add support for encrypting shared secret values
+| 2.3.2 |  7 Sep 2026 | Added option for sending Initiate Login requests to a tool using GET (rather then POST) |
